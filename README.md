@@ -12,7 +12,7 @@ Running 1m test @ http://localhost:8080/
     Latency     1.76ms    1.64ms  21.08ms   78.71%
     Req/Sec    15.10k     1.63k   20.20k    70.42%
   3,333,561 requests in 1.00m, 352.88MB read
-Requests/sec:  55,473.17
+Requests/sec:  57,473.17
 Transfer/sec:      5.87MB
 ```
 
@@ -99,6 +99,8 @@ wrk -t12 -c5000 -d30s http://localhost:8080/
 **Simplicity:**
 - No middleware, no router
 - Pure speed over features
+
+### https://belmont-blog.vercel.app/projects/http-server.html
 
 ## License
 
